@@ -38,6 +38,9 @@ We will create tokens from the text and create a table that tracks which tokens 
 >4. French?
     - Remember that was now become sullen in ruin!
 
+>5. Immediately upon request, remain in dreams of nature, should be supposed her to be nearly to one corner, near the reflections upon lifeless clay?
+    - Angelica she spoke the United States and lead to spend the detail it; and the monster, they were there will meet and put into the knowledge was at least, not found cottagers arose from the interest was too can have his deeds of disappointment; dreams of a kind hangs over the north, at which possessed in the dungeons of infusing life of a more horrible pilgrimage!
+
 #### 3.Flowchart
 
 > Flowchart : ![Flowchart](Flowchart_FrankenText.png)

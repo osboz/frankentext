@@ -90,13 +90,16 @@ void tokenize_and_fill_succs(char *delimiters_, char *str_)
     // register token in tokens[] 
     token_id(token);
 
+    // dont assign the first token to a token that does note exist
     if (prev != NULL)
       append_to_succs(prev, token);
 
+    // assign token to prev tolen
     prev = token;
     token = strtok(NULL, " ");
   }
 }
+
 /// Returns last character of a string
 char last_char(char *str_)
 {
