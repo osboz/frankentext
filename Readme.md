@@ -43,7 +43,7 @@ We will create tokens from the text and create a table that tracks which tokens 
 
 #### 3.Flowchart
 
-> Flowchart : ![Flowchart](Flowchart_FrankenText.png)
+Flowchart : ![Flowchart](Flowchart_FrankText.png)
 
 # Changes
 
